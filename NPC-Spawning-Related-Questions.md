@@ -7,7 +7,7 @@
 * ^ With that in mind, those squares that had a dice roll on them? Will never spawn another NPC again (when using traditional spawning). Players have asked in the past for a better solution to this.
 * You do not need Alt spawning on to make traditional spawning function.
 
-
+****
 
 ## Alt. Spawning
 ![image](https://user-images.githubusercontent.com/73253293/178162326-1059df4b-3ca1-4453-b8c9-127b326214a7.png)
