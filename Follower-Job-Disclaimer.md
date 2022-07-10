@@ -3,7 +3,7 @@
 
 
 For your follower companions (Displaying keyboard so you know what keys to press)
-# <img alt="YAP" src="https://i.imgur.com/a67ArLA.mp4">
+# <img src="https://i.imgur.com/a67ArLA.mp4">
 
 
 Need to see your group?
