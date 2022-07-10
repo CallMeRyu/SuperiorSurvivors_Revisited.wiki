@@ -28,4 +28,8 @@
 ![image](https://user-images.githubusercontent.com/73253293/178162461-c95f5002-6f76-49a0-a3b9-3942ff4c807a.png)
 ![image](https://user-images.githubusercontent.com/73253293/178162468-c06af0d8-5a02-4ed1-9739-237f190c50ad.png)
 ![image](https://user-images.githubusercontent.com/73253293/178162472-402ffff1-a065-42fd-9100-e955c49870ad.png)
+* This was created before Superior took over
+* Raider spawning event is similar to how players enjoy random events like heli events. 
+* Unlike the other two spawning, raiders will try their best to sniff you out, and chace you down. 
+* The raiders usually do not care about their surroundings or zombies (This may have changed in recent updates)
 
