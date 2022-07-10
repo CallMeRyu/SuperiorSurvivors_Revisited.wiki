@@ -38,3 +38,7 @@ This will do the most to keep your game stable, and lag free as possible, and gi
 * Unlike the other two spawning, raiders will try their best to sniff you out, and chace you down. 
 * The raiders usually do not care about their surroundings or zombies (This may have changed in recent updates)
 
+Also currently this feature isn't fully supported, do to '2 in 1' NOT revisited, removed it. It's coming back soon!
+![image](https://user-images.githubusercontent.com/73253293/178162729-bfbaf116-5a19-42e8-87ec-b9e602651325.png)
+
+
