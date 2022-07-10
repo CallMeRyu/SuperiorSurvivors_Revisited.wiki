@@ -47,10 +47,15 @@ Even when you unsubscribe to the mods or disable them in game, there's a chance 
 You do not *need* any of these NPC mods because Superior Survivors is the unification of all of them. 
 
 Survivors 2 in 1【Supports 41.65!】- 2680488822
+
 Super Survivors! (For Build 40) - 1331826879
+
 Subpar Survivors - 2521330369
+
 Superb Survivors! - 1905148104
+
 Survivors (Build 39) - 786130456
+
 
 Absolutely do not let these be in your mods, or nothing will work.
 [OBSOLATED] Superb Survivors! Fix - 1970439838
