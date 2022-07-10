@@ -19,10 +19,11 @@
 * Alt spawning works every hour, re-rolling new dice each time. 
 * You do not need traditional spawning on to make alt spawning to function
 * There is some confusion on 'each hour' spawning. If you have set 10% chance for each hour, that literally means that the 10 will fight against a 100 sided dice. If the 100 sided dice is lower than the 10 you set? NPCs will spawn that hour. The NEXT hour that passes? The 100 sided dice will roll again to see if it can beat the 10 you set.
-
-
-
 -
+
+
+
+
 ## Raider Spawning
 ![image](https://user-images.githubusercontent.com/73253293/178162461-c95f5002-6f76-49a0-a3b9-3942ff4c807a.png)
 ![image](https://user-images.githubusercontent.com/73253293/178162468-c06af0d8-5a02-4ed1-9739-237f190c50ad.png)
