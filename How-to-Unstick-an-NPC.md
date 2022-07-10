@@ -1,6 +1,7 @@
 NPCs will get stuck randomly. (More often with guns), but there is a temp solution
 
 Do this
+
 ![image](https://user-images.githubusercontent.com/73253293/178164266-68dbf72f-f514-4a65-a000-11b494fd5dc0.png)
 ![image](https://user-images.githubusercontent.com/73253293/178164307-7678aef1-4bf8-4b1c-b680-6f44950e3254.png)
 Will result in
