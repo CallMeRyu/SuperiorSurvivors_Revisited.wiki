@@ -1,5 +1,5 @@
 For your follower companions (Displaying keyboard so you know what keys to press)
-[video]https://i.imgur.com/p9iPiBv.mp4[/video]
+https://i.imgur.com/p9iPiBv.mp4
 
 
 Need to see your group?
