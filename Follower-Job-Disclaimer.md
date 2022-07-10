@@ -3,7 +3,7 @@
 
 
 ``For your follower companions (Displaying keyboard so you know what keys to press)
-![image](https://user-images.githubusercontent.com/73253293/178163692-a4287326-507c-4239-8cbe-04fa8b63bfb3.png)
+![](https://i.imgur.com/a67ArLA.gif)
 
 
 Need to see your group?
