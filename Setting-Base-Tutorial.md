@@ -3,3 +3,7 @@ You will see that where my mouse is pointed at is also not touching a yellow squ
 Be sure to also have 'safe base' set to 'on', otherwise the NPCs will ignore this entirely!
 
 ![image](https://user-images.githubusercontent.com/73253293/178161786-0fd39b3d-f667-43e5-8e6b-caca16e1829d.png)
+
+
+As you see here, I'm doing my best to keep position of left mouse button held down, and right as I would normally left click 'set' , I would instead let go of the left mouse button, thus creating the current work around on one of the current more annoying bugs
+![image](https://user-images.githubusercontent.com/73253293/178161969-328d8935-530f-4223-ba20-33fff88548f2.png)
