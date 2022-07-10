@@ -2,7 +2,7 @@
 * <u><b>Disclaimer</b></u>: Your followers? Are your responsibility. The ones that are under 'follow' job? They will not heal themselves while they are damaged & enemies are too close. It's darn near hard-coded for npcs to run when hurt, and I nearly blocked it entirely. This is currently the only way to prevent the situation "Followers won't run away in front of a horde of zombies" that has been consistently requested. This is the best I can do, and I'm not going to go another night forgetting to sleep trying to change this further. So if you want to keep your followers alive? They get bit or hurt? Either run away and force them to run with you? Or let the follower die. 
 
 
-``For your follower companions (Displaying keyboard so you know what keys to press)
+For your follower companions (Displaying keyboard so you know what keys to press)
 ![](https://i.imgur.com/a67ArLA.gif)
 
 
