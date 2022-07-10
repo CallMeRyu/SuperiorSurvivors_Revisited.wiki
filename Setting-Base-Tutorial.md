@@ -7,5 +7,7 @@ Be sure to also have 'safe base' set to 'on', otherwise the NPCs will ignore thi
 
 As you see here, I'm doing my best to keep position of left mouse button held down, and right as I would normally left click 'set' , I would instead let go of the left mouse button, thus creating the current work around on one of the current more annoying bugs
 
+
 Gifs I can't get embeded, so here's a link to the animated
+
 https://cdn.discordapp.com/attachments/995461408114364446/995470593526861824/ProjectZomboid64_4DPeTvEF2k-min.gif
