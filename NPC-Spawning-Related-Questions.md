@@ -19,6 +19,11 @@
 * Alt spawning works every hour, re-rolling new dice each time. 
 * You do not need traditional spawning on to make alt spawning to function
 * There is some confusion on 'each hour' spawning. If you have set 10% chance for each hour, that literally means that the 10 will fight against a 100 sided dice. If the 100 sided dice is lower than the 10 you set? NPCs will spawn that hour. The NEXT hour that passes? The 100 sided dice will roll again to see if it can beat the 10 you set.
+If you want the most out of spawning optimization
+* Groups should be left at 'Just 1 NPC group' to '1 to 2 groups'
+* Chance should not exceed 10%
+* Group size should be at 1 to '1 to 2'
+This will do the most to keep your game stable, and lag free as possible, and give you chances for NPCs to randomly appear when you least excpet them to.
 
 
 ***
