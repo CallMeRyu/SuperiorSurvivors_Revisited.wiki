@@ -3,7 +3,7 @@
 
 
 For your follower companions (Displaying keyboard so you know what keys to press)
-![image](https://i.imgur.com/a67ArLA.gif)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a67ArLA" data-context="false" ><a href="//imgur.com/a67ArLA"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 Need to see your group?
 ![image](https://user-images.githubusercontent.com/73253293/178161723-5b7a565b-fea0-495c-9acf-a8c4a7f49071.png)
