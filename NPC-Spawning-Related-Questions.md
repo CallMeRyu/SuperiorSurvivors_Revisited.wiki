@@ -35,7 +35,7 @@ This will do the most to keep your game stable, and lag free as possible, and gi
 ![image](https://user-images.githubusercontent.com/73253293/178162472-402ffff1-a065-42fd-9100-e955c49870ad.png)
 * This was created before Superior took over
 * Raider spawning event is similar to how players enjoy random events like heli events. 
-* Unlike the other two spawning, raiders will try their best to sniff you out, and chace you down. 
+* Unlike the other two spawning, raiders will try their best to sniff you out, and hunt you down. 
 * The raiders usually do not care about their surroundings or zombies (This may have changed in recent updates)
 
 Also currently this feature isn't fully supported, do to '2 in 1' NOT revisited, removed it. It's coming back soon!
