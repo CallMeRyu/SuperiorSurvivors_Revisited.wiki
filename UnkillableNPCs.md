@@ -1,7 +1,7 @@
 NPCs acting unkillable? Wish to fight back?
 
+![firefox_4KyGH2dEdV](https://user-images.githubusercontent.com/73253293/178176541-36373f93-c3df-49ba-a238-0b77e15ff11d.png)
 
-![image](https://user-images.githubusercontent.com/73253293/178164734-efd20882-49ff-4b74-93a9-d3ecca156087.png)
 
 You also can do
 
