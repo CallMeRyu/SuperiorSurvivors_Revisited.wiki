@@ -10,3 +10,6 @@ Will result in
 This is not 100% proof. There is rare cases an NPC will 'Hardcode' freeze. For that, relogging your game is the only solution for now.
 Is there work being put into fixing this issue? YES. Ryuu uses this mod, and hates that this is a thing as much as you do.
 Meaning it's being looked into.
+
+There's also reports that you can do this:
+![image](https://user-images.githubusercontent.com/73253293/178212393-78ffbbf3-3a96-4ea5-b190-40853dd02967.png)
