@@ -9,6 +9,7 @@
 ![TbUzLHPu7m](https://user-images.githubusercontent.com/73253293/178213562-fec05821-056c-43cc-b6fa-1d95459da2f8.png)
 
 And now you have control of the NPC!
+
 ![ProjectZomboid64_VuZCGipJau](https://user-images.githubusercontent.com/73253293/178213580-004494ac-5138-451f-89f4-5ec9f1884165.png)
 
 
