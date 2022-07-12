@@ -33,6 +33,12 @@ Each of the NPC modder is under the assumption that the NPCs will die off due to
 This logic excludes groups.
 ![image](https://user-images.githubusercontent.com/73253293/178568401-ec5ddbbb-a3c0-464a-b6dc-f73b18a6bb7b.png)
 
+##
+### Group size
+It is recommended to stay at 'Only 1' or 'Random 1 to 2'. Remember: The amount of groups DOUBLES the amount of NPCs.
+6 groups and size 2? Would mean that hour (if beats 100 sided dice) would get up to 12 NPCs THAT in game hour. 
+![image](https://user-images.githubusercontent.com/73253293/178570080-579aacb6-1b03-48f5-a5df-a1a2ce36f65e.png)
+
 
 
 
