@@ -17,11 +17,8 @@ You want this to stay *Under* 'normal' value. If you are wanting the idea of 'I 
 then this option WILL not give you that. You want 'alt spawning' instead. However, if you're wanting some NPCs to spawn ONCE, in an area and never again? This is your option to goto.
 ![image](https://user-images.githubusercontent.com/73253293/178567504-91b4f1a1-b5c6-4b3e-867c-f3de1121cdfd.png)
 
-
-
 #
-#
-#
+## Alt Spawning conditions
 
 If you are wanting to try Alt spawning, this is what I recommend for your spawning conditions
 ![image](https://user-images.githubusercontent.com/73253293/178568306-e0f6236e-7ea3-4458-83d5-91e597b5891b.png)
