@@ -11,8 +11,9 @@ First, you want to setup the proper spawning conditions
 
 
 
-
-##NPC spawn rate: 
+#
+##NPC spawn rate: (Traditional Spawning)
+#
 You want this to stay *Under* 'normal' value. If you are wanting the idea of 'I want NPCs to possibly appear even when I'm at my own base',
 then this option WILL not give you that. You want 'alt spawning' instead. However, if you're wanting some NPCs to spawn ONCE, in an area and never again? This is your option to goto.
 ![image](https://user-images.githubusercontent.com/73253293/178567504-91b4f1a1-b5c6-4b3e-867c-f3de1121cdfd.png)
