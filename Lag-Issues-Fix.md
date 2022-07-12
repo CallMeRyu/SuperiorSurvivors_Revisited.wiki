@@ -19,7 +19,9 @@ then this option WILL not give you that. You want 'alt spawning' instead. Howeve
 
 
 
-
+#
+#
+#
 
 If you are wanting to try Alt spawning, this is what I recommend for your spawning conditions
 ![image](https://user-images.githubusercontent.com/73253293/178568306-e0f6236e-7ea3-4458-83d5-91e597b5891b.png)
