@@ -23,6 +23,7 @@ then this option WILL not give you that. You want 'alt spawning' instead. Howeve
 If you are wanting to try Alt spawning, this is what I recommend for your spawning conditions
 ![image](https://user-images.githubusercontent.com/73253293/178568306-e0f6236e-7ea3-4458-83d5-91e597b5891b.png)
 # 
+## Alt Spawn Percent
 9% because every in game hour, that 9 will be facing against a 100 sided dice. Each time that 100 sided dice is LOWER than the 9 we choose? 
 THAT'S when an NPC (or more depending on settings) will spawn. This controls the groups and group sizes. 
 ![image](https://user-images.githubusercontent.com/73253293/178568401-ec5ddbbb-a3c0-464a-b6dc-f73b18a6bb7b.png)
