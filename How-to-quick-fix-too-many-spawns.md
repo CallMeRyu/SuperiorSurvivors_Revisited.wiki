@@ -1,6 +1,6 @@
 Either you have set up too many npc spawning options and you just want a fresh wipe of them all? But you want to keep your save?
 
-###Update:
+### Update:
 ![steam_EiEp7F9We6](https://user-images.githubusercontent.com/73253293/179119448-8a496844-a50e-48bb-a8fb-ab6ab7742442.png)
 
 
