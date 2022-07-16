@@ -6,5 +6,5 @@ You are about to disable the thing that is letting you know which mod *BREAKS* S
 
 However if you wish to help the community by documenting other critical mods that breaks the superior survivors mod, Ryuu is requesting all the help possible. So reporting one you know that breaks helps everyone in the long run.
 
-Just go to the options menu of the survivors mod, and switch this option to off, and re-log into your game.
+### Just go to the options menu of the survivors mod, and switch this option to off, and re-log into your game.
 ![image](https://user-images.githubusercontent.com/73253293/179342524-860c4f05-9f65-44e8-893d-ae1fb8125952.png)
