@@ -7,7 +7,6 @@ If you would rather NPCs not steal from you then follow the first image's guide
 
 
 
-If you keep this on (which is ideal) then...
 * If you make a new place your base? You STILL need to right click, and set new base bounderies
 ![image](https://user-images.githubusercontent.com/73253293/178161517-0d001a24-2fc1-4835-a687-2dabdaf7abf4.png)
 
