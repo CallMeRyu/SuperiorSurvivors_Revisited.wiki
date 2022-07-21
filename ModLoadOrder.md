@@ -2,7 +2,7 @@
 
 
 ## The EASIEST method, first get this mod
-https://steamcommunity.com/sharedfiles/filedetails/?id=2694448564&searchtext=mod+manager
+### https://steamcommunity.com/sharedfiles/filedetails/?id=2694448564&searchtext=mod+manager
 ![ProjectZomboid64_P5orx30Ei4](https://user-images.githubusercontent.com/73253293/180306249-49fc508c-9b61-4eb9-87cd-bb77e90db4a1.png)
 
 
