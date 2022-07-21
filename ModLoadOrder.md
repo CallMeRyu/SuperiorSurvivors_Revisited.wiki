@@ -15,4 +15,6 @@
 ![image](https://user-images.githubusercontent.com/73253293/180306514-2ae6264f-a84e-42f2-b232-0aefaaaee525.png)
 
 
+# NOTE
+## IF you enable a new mod? You will need to add Superior Survivors at the bottom of the load order again
 
