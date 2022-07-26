@@ -2,6 +2,7 @@ Current known bugs (will be writing as I go, so expect edits)
 
 ### User Knowledge
 ![image](https://user-images.githubusercontent.com/73253293/181114119-8d3e4dcc-192f-4dce-bf47-d44300884747.png)
+* There are users that report they can't damage NPCs. [Click Me For A Possible Fix](https://github.com/DartVonRyuu/SuperiorSurvivors_Revisited/wiki/UnkillableNPCs)
 
 
 * If you can not pickup any object in the game, then you have a mod conflict. 
