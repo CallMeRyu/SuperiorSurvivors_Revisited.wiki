@@ -1,5 +1,9 @@
 Current known bugs (will be writing as I go, so expect edits)
 
+# Something to know
+![image](https://user-images.githubusercontent.com/73253293/181114119-8d3e4dcc-192f-4dce-bf47-d44300884747.png)
+
+
 * If you can not pickup any object in the game, then you have a mod conflict. 
 
 * Sometimes NPCs will get stuck in a Logic loop and not run away from zeds 
