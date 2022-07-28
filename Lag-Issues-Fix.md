@@ -1,6 +1,6 @@
 # How to prevent this mod from lagging your game to death: The tutorial
 
-## [Guide to get More FPS - CLICK ME](https://github.com/DartVonRyuu/SuperiorSurvivors_Revisited/wiki/MoreFPS)
+## * [Guide to get More FPS - CLICK ME](https://github.com/DartVonRyuu/SuperiorSurvivors_Revisited/wiki/MoreFPS)
 
 
 The main reason you will lag with this mod is trying to set the spawning far too high. 
