@@ -1,5 +1,8 @@
 # How to prevent this mod from lagging your game to death: The tutorial
 
+## [Guide to get More FPS](https://github.com/DartVonRyuu/SuperiorSurvivors_Revisited/wiki/MoreFPS)
+
+
 The main reason you will lag with this mod is trying to set the spawning far too high. 
 Keep in mind that NPCs are 'ragdolls' that are being given a stream of console commands. 
 The more you have of NPCs, the more console commands are being given at a time. 
