@@ -1,4 +1,4 @@
-Welcome to the SuperiorSurvivors_Revisited wiki.
+Welcome to the Survivors wiki.
 There are several pages to assist in many issues/tutorials.
  Look to the right of this page. --------------------------> 
 
